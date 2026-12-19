@@ -1,33 +1,22 @@
 # Roadmap
 
-> **Disclaimer:** This is a solo project. All timelines are aspirational, not promises. Life happens, and motivation ebbs and flows. If something slips, it is because I am one person.
+The roadmap describes possible areas of work. Priorities and timing may change.
 
-## Short-term (next few months)
+## Near term
 
-- [ ] Feature parity between the Rust desktop app and the Flutter mobile app
-- [ ] Note sync between desktop and mobile (local network or USB)
-- [ ] Polish the desktop editor: undo/redo, better image handling, smoother UX
-- [ ] Keyboard shortcuts overhaul
-- [ ] Proper error handling and crash reporting
+- Improve feature parity between the Rust desktop app and Flutter mobile app.
+- Explore local options for transferring notes between desktop and mobile.
+- Improve editor history, media handling, keyboard shortcuts, and error reporting.
+- Add Linux packages.
 
-## Mid-term (this year, maybe)
+## Longer term
 
-- [ ] Optional cloud sync (end-to-end encrypted, BYO storage or built-in)
-- [ ] Plugin system that lets people write small extensions without forking the whole app
-- [ ] Theme store or theme editor
-- [ ] Linux packages (`.deb`, `.rpm`, Flatpak)
-- [ ] Windows installer improvements (NSIS)
-- [ ] Mobile push notifications for streak reminders and daily quotes
+- Consider optional, end-to-end encrypted synchronization.
+- Explore a theme editor and a lightweight extension system.
+- Evaluate mobile notifications and widgets.
+- Consider collaboration features and a web version.
 
-## Long-term
+## Out of scope
 
-- [ ] Collaborative notes: real-time or async sharing between users
-- [ ] Web version (possibly Lite) for browser access
-- [ ] Public API for third-party integrations
-- [ ] Native mobile notifications and widgets
-- [ ] Translation system and i18n
-
-## Non-goals (for now)
-
-- Replacing Obsidian, Notion, or any other big notes app. Nobaro is a digital soul, not a productivity tool.
-- Monetization. No subscriptions, no ads, no AI-generated filler.
+- Replacing general-purpose knowledge-management tools.
+- Advertising, subscriptions, or AI-generated writing features.

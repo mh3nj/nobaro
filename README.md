@@ -10,8 +10,9 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"/></a>
-  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-1.80%2B-orange.svg" alt="Rust"/></a>
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-1.90%2B-orange.svg" alt="Rust"/></a>
   <a href="https://tauri.app/"><img src="https://img.shields.io/badge/Tauri-v2-blue.svg" alt="Tauri v2"/></a>
+  <a href="https://github.com/mh3nj/nobaro/releases"><img src="https://img.shields.io/badge/Release-v2.0.0-blue.svg" alt="Release v2.0.0"/></a>
   <a href="https://github.com/mh3nj/nobaro-mobile"><img src="https://img.shields.io/badge/Mobile-Flutter-02569B.svg" alt="Flutter mobile app"/></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"/></a>
 </p>
@@ -20,11 +21,11 @@
 
 > ## A note from the author
 >
-> NOBARO started as a PureBasic project, then a Python desktop app. The current desktop release is a Rust and Tauri v2 rewrite with a Flutter mobile companion.
+> NOBARO began as LifeNote, a PureBasic journaling project. The first NOBARO
+> desktop release was written in Python. Version 2.0.0 is a Rust and Tauri v2
+> desktop app, with a separate Flutter mobile app.
 >
 > The mobile app lives at [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile).
->
-> Same soul, new body.
 
 ---
 
@@ -195,9 +196,11 @@ The name sounds like "no bar": no barriers, no subscriptions. The tagline is onl
 
 ## Quick Start
 
-### Windows installer (recommended)
+### Windows installer
 
-Download `Nobaro_2.0.0_x64-setup.exe` or `.msi` from the [Releases](https://github.com/mh3nj/nobaro/releases) page and run it. No Rust or Node needed.
+Check the [Releases](https://github.com/mh3nj/nobaro/releases) page for a
+Windows installer. If no installer is available, follow the
+[build-from-source instructions](#building-from-source).
 
 ### From source
 

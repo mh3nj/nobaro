@@ -9,7 +9,7 @@ I made this choice deliberately. A note-taking app used on a phone has different
 ## Desktop (Rust + Tauri v2)
 
 ```
-nobaro/ (v3)
+nobaro/ (v2.0.0)
 ├── src/                    # React/TypeScript frontend (Vite)
 │   ├── App.tsx             # Application shell
 │   ├── components/         # UI components and modals
@@ -38,13 +38,15 @@ A small binary, a native feel, and a real system tray. The frontend stays web te
 
 The Flutter companion lives in its **own repository**:
 
-👉 **[github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile)**
+[github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile)
 
-It is a standard Flutter project targeting Android (and more), sharing the same data model and JSON storage format so notes stay portable between desktop and mobile. It also serves as the project's professional GitHub repo template.
+It is a Flutter project targeting Android. The mobile app uses the same data
+model and JSON storage format as the desktop app so notes remain portable
+between devices.
 
 ---
 
-## Data Format
+## Data format
 
 Both apps store data as plain JSON files in a `data/` directory:
 

@@ -1,16 +1,10 @@
 # Support
 
-This is a one-person project, so support is best-effort.
+For bugs and feature requests, open an issue in the
+[NOBARO Desktop repository](https://github.com/mh3nj/nobaro/issues). Search
+existing issues first and include enough detail to reproduce the problem.
 
-## Bug Reports and Feature Requests
+Do not post personal journal data or security vulnerabilities in public
+issues. See [SECURITY.md](SECURITY.md) for private vulnerability reporting.
 
-Open a [GitHub Issue](https://github.com/mh3nj/nobaro/issues) and I will get to it when I can.
-
-## Before You Ask
-
-- Check existing issues. Someone might already be working on it.
-- Be clear about what you are seeing and what you expect.
-
-## Response Times
-
-I cannot promise a timeline. I will do my best to reply within a few days, but sometimes life gets in the way. Thanks for understanding.
+This project is maintained on a best-effort basis, so response times may vary.
