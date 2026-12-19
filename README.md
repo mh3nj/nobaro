@@ -50,7 +50,7 @@
 
 NOBARO is a note engine that keeps your writing on your own machine. No cloud, no accounts, no ads, no feed telling you what to write.
 
-It is a Rust and Tauri v2 desktop app. You write notes, tag them with moods, and the app tracks streaks, XP, and the long patterns of your life over time. A Flutter mobile companion shares the same data model.
+It is a Rust and Tauri v2 desktop app. You write notes, tag them with moods, and the app tracks streaks, XP, and the long patterns of your life over time. A separate Flutter app is maintained for Android.
 
 The name sounds like "no bar": no barriers, no subscriptions. The tagline is only half a joke.
 
@@ -62,6 +62,7 @@ The name sounds like "no bar": no barriers, no subscriptions. The tagline is onl
 - Rich text editor with bold, italic, underline, strikethrough, highlight, headings, fonts, colors, alignment, and RTL support.
 - Mood tags for every note, plus a 60-day mood bar.
 - ASCII art gallery with search, create, edit, delete, and one-click injection into a note.
+- Writing prompts, checklists, timestamps, and a command bar with keyboard shortcuts.
 
 **Motivation**
 
@@ -78,20 +79,23 @@ The name sounds like "no bar": no barriers, no subscriptions. The tagline is onl
 
 **Tools**
 
-- Full-text search across every note.
+- Search saved journal entries by text or tag.
 - Stats and analytics: overview, mood graphs, calendars, word frequency, monthly views, and annual review export.
+- Year in Pixels, note-to-note links, a Pahlavi calendar, and a focus timer.
 - Reusable note templates.
 - QBasic-style animated screensaver.
+- Cassette-style voice recording, alongside attached images, audio, video, and files.
 - XOR-based encrypted export (`.lne`) with a password.
-- Media attachments for images, audio, video, and any other file.
-- Automatic timestamped backups.
-- Five themes: QBasic Classic, Green Phosphor, Amber Phosphor, Midnight, Paper.
-- Distraction-free full-screen reading mode.
-- English and Farsi UI with RTL support.
-- Configurable autosave.
+- Manually generated, date-stamped JSON backups.
+- 39 themes, including five retro themes and light/dark variants.
+- Interface in English, Farsi, German, Korean, Chinese, Japanese, and Arabic, with RTL support for Farsi and Arabic.
+- Distraction-free reading mode and configurable autosave.
 - Desktop settings: run at startup, run at startup in tray, and close to tray.
 - System tray with Show and Quit, plus left-click to restore the window.
-- A pixel pet that lives alongside your notes.
+- Six configurable pixel pets with adjustable size and movement speed.
+- Desktop-side HotSync package export/import and theme bundle export. The
+  mobile app cannot import these packages, and there is no automatic device
+  synchronization.
 
 ## Screenshots
 
@@ -136,7 +140,7 @@ The name sounds like "no bar": no barriers, no subscriptions. The tagline is onl
     <td align="center">
       <img src="docs/screenshots/desktop-themes.webp" alt="Themes" width="400" loading="lazy" />
       <br /><strong>Themes</strong><br />
-      QBasic Classic, Green Phosphor, Amber Phosphor, Midnight, Paper.
+      39 retro and custom themes, with light and dark variants.
     </td>
     <td align="center">
       <img src="docs/screenshots/desktop-templates.webp" alt="Templates" width="400" loading="lazy" />
@@ -172,7 +176,7 @@ The name sounds like "no bar": no barriers, no subscriptions. The tagline is onl
     <td align="center">
       <img src="docs/screenshots/desktop-languages.webp" alt="Languages" width="400" loading="lazy" />
       <br /><strong>Languages</strong><br />
-      English and Farsi, with RTL support.
+      Seven interface languages, including RTL support for Farsi and Arabic.
     </td>
     <td align="center">
       <img src="docs/screenshots/desktop-menu-1.webp" alt="Menu" width="400" loading="lazy" />
@@ -212,11 +216,17 @@ npm install
 npm run tauri dev
 ```
 
-Notes are stored as plain JSON in the app data folder.
+Application state is stored locally in the desktop WebView. Use the JSON
+backup option to create a portable backup file.
 
 ## Privacy and Data
 
-NOBARO is offline first. It makes no network connections, has no accounts, and collects no telemetry. Data is stored as plain JSON on your disk, with automatic timestamped backups. Exported archives can be protected with a password and XOR encryption (`.lne`). That encryption is not strong; it keeps casual eyes out.
+NOBARO is offline first. Journaling does not require an account or cloud
+service. Desktop app state is stored locally in the WebView, and the app can
+generate JSON backups and exports on request. Exported archives can be
+protected with a password and XOR encryption (`.lne`); this is not strong
+encryption and should not be used to protect sensitive information from a
+determined attacker.
 
 ## Architecture
 
@@ -234,7 +244,10 @@ Outputs are written to `src-tauri/target/release/bundle/`.
 
 ## Mobile Companion
 
-The Flutter version is at [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile). It shares the data model and JSON storage format.
+The Android app is maintained separately at
+[github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile).
+Desktop HotSync handles desktop packages only; the mobile app cannot import
+them, and there is no automatic device synchronization.
 
 ## Roadmap
 

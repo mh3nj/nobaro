@@ -8,7 +8,7 @@ export interface AsciiArtItem {
 export const BUILTIN_ASCII_ART: AsciiArtItem[] = [
   {
     "name": "Blue Screen of Life",
-    "art": "╔══════════════════════════════════════╗\n║  NOBARO v1                           ║\n║  Your Digital Soul                   ║\n╠══════════════════════════════════════╣\n║  10 PRINT \"you matter\"               ║\n║  20 GOTO 10                          ║\n╚══════════════════════════════════════╝",
+    "art": "╔══════════════════════════════════════╗\n║  NOBARO v2.0.0                       ║\n║  Your Digital Soul                   ║\n╠══════════════════════════════════════╣\n║  10 PRINT \"you matter\"               ║\n║  20 GOTO 10                          ║\n╚══════════════════════════════════════╝",
     "builtin": true
   },
   {

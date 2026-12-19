@@ -4,28 +4,28 @@ This file records notable changes to NOBARO Desktop. Entries follow
 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.0.0] - 2026-12-17
+## [2.0.0] - 2026-12-19
 
 ### Added
 
-- Rust and Tauri v2 desktop application.
+- Rust and Tauri v2 desktop application, replacing the Python desktop implementation.
 - Windows MSI and NSIS installers, plus a portable executable.
-- Updated logo assets for desktop and mobile.
-- System tray controls, including Show and Quit actions.
-- Optional startup behavior and close-to-tray settings.
-- An About section with project links and release information.
 - Seven-language interface: English, Farsi, German, Korean, Chinese, Japanese,
   and Arabic.
+- 39 themes, including five retro themes and light/dark variants.
+- Pixel pets, a focus timer, Year in Pixels, Pahlavi calendar support, and links
+  between notes.
+- Cassette-style voice recording and manual HotSync package export/import for
+  notes, letters, and templates.
+- System tray controls, startup options, and close-to-tray behavior.
+- Updated desktop branding and project information in the About section.
 
 ### Changed
 
-- Replaced the Python desktop implementation with the Rust and Tauri v2 app.
-- Updated the desktop interface and branding for the NOBARO 2.0 release.
-- The in-app logo responds to the selected theme.
-
-### Fixed
-
-- Corrected desktop settings behavior for startup and tray options.
+- Major desktop release: the Rust/Tauri application succeeds the Python v1
+  implementation while retaining the journaling foundation and core writing
+  features.
+- Updated the interface and release metadata to NOBARO 2.0.0.
 
 ## Earlier history
 
