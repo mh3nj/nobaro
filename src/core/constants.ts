@@ -16,7 +16,7 @@ export interface ThemeConfig {
 }
 
 export const APP_NAME = 'NOBARO';
-export const APP_VERSION = '2.1.0';
+export const APP_VERSION = '2.0.0';
 export const APP_TAGLINE = 'Your Digital Soul';
 
 const RETRO_THEMES: Record<string, ThemeConfig> = {

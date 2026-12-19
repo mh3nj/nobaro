@@ -1,47 +1,38 @@
-# NOBARO v2.1.0: Your Digital Soul (Desktop)
+# NOBARO Desktop 2.0.0
 
-> A minor upgrade to v2.0.0 — desktop polish, tray, settings, and repo professionalism.
-
-NOBARO is a peaceful, **fully offline** note engine. No cloud. No accounts. No ads. No algorithm. Just you, a blue screen, and a cursor.
-
----
-
-## What's new in this release
-
-- **System tray** — a tray icon with a Show/Quit menu; left-click shows the window; close-to-tray hides to the tray instead of quitting.
-- **Desktop settings** — "Run at startup", "Run at startup in tray", "Close to tray" checkboxes in Settings (desktop build only). The first two are mutually exclusive.
-- **About dialog** — developer/studio credits, latest-version link, and issue-report link.
-- **Theme-reactive logo** — the in-app logo reacts to the selected theme color; the taskbar icon stays static.
-- **Professional repository** — README, CONTRIBUTING, ARCHITECTURE, CHANGELOG, ROADMAP, SECURITY, SUPPORT, CODE_OF_CONDUCT, LICENSE, and GitHub issue/PR templates.
+NOBARO Desktop 2.0.0 is the Rust and Tauri v2 major release, succeeding the
+Python desktop v1. It keeps the journaling foundation and expands it with new
+writing, reflection, personalization, and desktop features.
 
 ## Features
 
-- Unlimited notes per day with a rich-text editor (bold, italic, headings, colors, alignment, RTL)
-- Mood tracking + 60-day mood bar
-- XP, levels & achievements; daily streaks
-- Sealed letters to your future self
-- Full-text search, stats, mood graphs, calendars, word frequency
-- Templates, media attachments, encrypted exports, automatic backups
-- QBasic-style screensaver, cozy reading mode
-- 7 languages: English, Farsi, German, Korean, Chinese, Japanese, Arabic
-- 5 themes: QBasic Classic, Green Phosphor, Amber Phosphor, Midnight, Paper
-- System tray, autostart, close-to-tray
+- Rich-text notes with mood tracking, media attachments, voice recording, and
+  right-to-left text support.
+- Streaks, experience points, levels, and achievements.
+- Sealed letters and reminders for notes written on the same day in a prior year.
+- Search, statistics, calendars, Year in Pixels, a Pahlavi calendar, and linked
+  notes.
+- Writing prompts, templates, a focus timer, ASCII art, and a screensaver.
+- Six configurable pixel pets and a gallery of 39 themes.
+- A seven-language interface, with RTL support for Farsi and Arabic.
+- Desktop-side HotSync package export/import for notes, letters, and templates.
+- Manually generated, date-stamped JSON backups and password-protected exports.
+- System tray controls, optional startup behavior, and close-to-tray settings.
+- Windows MSI and NSIS installers, plus a portable executable.
 
-## How to run
+The desktop app and the separate Flutter mobile app do not synchronize or
+exchange HotSync packages. HotSync import/export is a manual desktop operation.
 
-1. Download `Nobaro_2.1.0_x64-setup.exe` (NSIS) or `Nobaro_2.1.0_x64_en-US.msi`
-2. Run the installer
-3. Launch NOBARO — that's it. No Rust or Node required.
+## Installation
 
-The app is **fully portable**: all your notes are saved in the app data folder.
+Check [GitHub Releases](https://github.com/mh3nj/nobaro/releases) for a
+Windows installer. If no installer is available, follow the
+[build-from-source instructions](README.md#building-from-source).
 
-## Links
+To run from source, see the [README](README.md).
 
-- Repository: [github.com/mh3nj/nobaro](https://github.com/mh3nj/nobaro)
-- Mobile (Flutter): [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile)
-- Original inspiration: [github.com/mh3nj/lifenote](https://github.com/mh3nj/lifenote)
+## Related projects
 
----
-
-*Developed by [mh3nj](https://github.com/mh3nj) · [mh3n.com](https://mh3n.com)*
-*Logo designed by [parsegan.com](https://parsegan.com) · Sponsored by [dahgan.com](https://dahgan.com)*
+- Desktop source: [github.com/mh3nj/nobaro](https://github.com/mh3nj/nobaro)
+- Mobile app: [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile)
+- Original project: [github.com/mh3nj/LifeNote](https://github.com/mh3nj/LifeNote)

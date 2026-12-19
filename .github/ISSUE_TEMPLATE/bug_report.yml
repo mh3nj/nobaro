@@ -46,7 +46,7 @@ body:
     id: version
     attributes:
       label: NOBARO version
-      description: Shown in the About dialog (e.g. v2.1.0) — or the release tag
+      description: Shown in the About dialog (e.g. v2.0.0) — or the release tag
     validations:
       required: true
 
