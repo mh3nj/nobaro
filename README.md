@@ -140,6 +140,43 @@ Take your soul with you. The Flutter version of NOBARO lives at:
 
 It shares the same data model and JSON storage format, so notes stay portable.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-editor.webp" alt="Desktop main editor" width="400" />
+      <br />
+      <strong>Main editor</strong>
+      <br />
+      Write unlimited notes per day with rich text and mood tags.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-ascii-gallery.webp" alt="ASCII art gallery" width="400" />
+      <br />
+      <strong>ASCII art gallery</strong>
+      <br />
+      Browse, search, create, and inject ASCII art into any note.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-stats.webp" alt="Stats and mood graph" width="400" />
+      <br />
+      <strong>Stats and mood graph</strong>
+      <br />
+      See your mood patterns, streaks, and word frequency over time.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-themes.webp" alt="Theme comparison" width="400" />
+      <br />
+      <strong>Themes</strong>
+      <br />
+      Five themes from QBasic Classic to Midnight.
+    </td>
+  </tr>
+</table>
+
 ## Roadmap
 
 See [ROADMAP.md](ROADMAP.md).
