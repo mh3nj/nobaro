@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.nobaro-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.nobaro-scroll::-webkit-scrollbar-track {
+  background: var(--nb-bg);
+}
+
+.nobaro-scroll::-webkit-scrollbar-thumb {
+  background: var(--nb-bg-btn);
+  border: 1px solid var(--nb-border);
+}
+
+.nobaro-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--nb-accent);
+}
+
+.nobaro-editor {
+  outline: none;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.55;
+}
+
+.nobaro-editor h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--nb-accent);
+  margin: 0.25em 0;
+}
+
+.nobaro-editor h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--nb-fg);
+  margin: 0.2em 0;
+}
+
+.nobaro-editor h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--nb-fg-dim);
+  margin: 0.15em 0;
+}
+
+.nobaro-editor pre.nobaro-ascii {
+  font-family: 'Courier New', Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.15;
+  white-space: pre;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+  padding: 0.35rem 0;
+}
+
+.nobaro-crt-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.16) 0px,
+      rgba(0, 0, 0, 0.16) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    radial-gradient(circle at center, transparent 62%, rgba(0, 0, 0, 0.28) 100%);
+}

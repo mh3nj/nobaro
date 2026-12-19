@@ -1,0 +1,17 @@
+{
+  "name": "NOBARO — Your Digital Soul",
+  "short_name": "NOBARO",
+  "description": "Offline-first retro QBasic note engine with 39 themes, Pixel Pets, Pahlavi calendar, and 7 languages.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0000AA",
+  "theme_color": "#0000CC",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
