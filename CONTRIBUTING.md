@@ -68,3 +68,88 @@ npm install
 
 # Run in dev mode (hot reload for the UI; Rust rebuilds on change)
 npm run tauri dev
+```
+
+## Code Style
+
+Match the existing code. When in doubt, follow these rules:
+
+- **Rust:** `rustfmt` formatting; clippy-clean when possible.
+- **TypeScript/React:** follow the existing component style; keep components small.
+- **Naming:** `snake_case` for Rust functions and variables, `camelCase` for TS.
+- **Strings:** all user-visible strings go in `src/assets/lang.ts` (7 languages). Never hardcode UI text in components.
+- **Theme:** never hardcode colors or fonts in a component. Use the `theme` prop or `THEMES`.
+- **Keep the dependency tree small.** NOBARO's soul is a blue screen and a cursor.
+
+## Project Structure
+
+```
+src/                React/TypeScript frontend (Vite)
+src-tauri/          Rust backend (Tauri v2)
+public/             Static assets (logo.svg)
+docs/               Banner, screenshots
+```
+
+New features should be self-contained: a component in `src/components/` plus, if needed, a Tauri command in `src-tauri/src/lib.rs`.
+
+## Testing
+
+NOBARO does not have a formal test suite yet. Help us build one. Until then:
+
+1. Typecheck the frontend:
+
+```bash
+npx tsc --noEmit
+```
+
+2. Build the frontend:
+
+```bash
+npm run build
+```
+
+3. Smoke-test the app:
+
+```bash
+npm run tauri dev
+```
+
+4. Exercise the feature you touched: create data, save, reload, and confirm nothing crashes.
+
+## Pull Request Process
+
+1. **Fork** the repo and create your branch from `main`:
+
+```bash
+git checkout -b fix/describe-the-fix
+```
+
+2. **Commit** your changes with a clear message. See [Commit Guidelines](#commit-guidelines).
+3. **Test.** Run the typecheck, build, and a manual smoke test.
+4. **Push** and open a PR against `main`, using the [Pull Request template](.github/PULL_REQUEST_TEMPLATE.md).
+5. A maintainer will review. Be patient. This is a small project run by real people.
+
+### PR Checklist
+
+- [ ] My code follows the project's code style
+- [ ] I added a `CHANGELOG.md` entry under "Unreleased"
+- [ ] I tested the change manually (`npm run tauri dev`)
+- [ ] User-visible strings are in `src/assets/lang.ts` (all 7 languages)
+- [ ] No hardcoded colors or fonts; the theme system is used
+- [ ] I updated the README if the change affects usage
+
+## Commit Guidelines
+
+- Write concise, descriptive commit messages: what changed and why.
+- One logical change per commit.
+- Use the present tense: "Add", "Fix", not "Added", "Fixed".
+- Example: `Fix streak counter resetting after midnight`
+
+## Release Process
+
+Maintainers only:
+
+1. Bump `APP_VERSION` in `src/core/constants.ts`, `src-tauri/tauri.conf.json`, and `src-tauri/Cargo.toml`, then add a `CHANGELOG.md` entry.
+2. Build: `npm run build && npx tauri build`
+3. Write a `RELEASE_NOTES.md` for the tag.
+4. Upload the MSI or NSIS installer and `.exe` to GitHub Releases.
