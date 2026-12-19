@@ -20,11 +20,11 @@
 
 > ## A note from the author
 >
-> NOBARO was inspired by [github.com/mh3nj/lifenote](https://github.com/mh3nj/lifenote). It began as a PureBasic project, moved to a Python desktop app (v1), and is now a Rust + Tauri v2 desktop app (v2) with a Flutter mobile companion.
+> NOBARO started as a PureBasic project, then a Python desktop app. The current desktop release is a Rust and Tauri v2 rewrite with a Flutter mobile companion.
 >
-> The mobile Flutter version lives at [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile).
+> The mobile app lives at [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile).
 >
-> This is a full rebrand and a full redesign. Same soul, new body.
+> Same soul, new body.
 
 ---
 
@@ -32,9 +32,8 @@
 
 - [What is NOBARO?](#what-is-nobaro)
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Quick Start](#quick-start)
-  - [Option 1: Windows installer (recommended)](#option-1-windows-installer-recommended)
-  - [Option 2: From source](#option-2-from-source)
 - [Privacy and Data](#privacy-and-data)
 - [Architecture](#architecture)
 - [Building from Source](#building-from-source)
@@ -48,75 +47,173 @@
 
 ## What is NOBARO?
 
-NOBARO is a note engine for people who want their thoughts to live **on their own machine**. No cloud. No accounts. No ads. No algorithm telling you what to write.
+NOBARO is a note engine that keeps your writing on your own machine. No cloud, no accounts, no ads, no feed telling you what to write.
 
-It is a **Rust + Tauri v2** desktop app with a **Flutter mobile companion**. You write notes, tag them with moods, and the app keeps track of streaks, XP, and the patterns of your life over time.
+It is a Rust and Tauri v2 desktop app. You write notes, tag them with moods, and the app tracks streaks, XP, and the long patterns of your life over time. A Flutter mobile companion shares the same data model.
 
-> Why "NOBARO"? It sounds like **"no bar"**: no barriers, no subscriptions, no nonsense. The tagline *"Your Digital Soul"* is a joke we are only half-serious about.
+The name sounds like "no bar": no barriers, no subscriptions. The tagline is only half a joke.
 
 ## Features
 
 **Writing**
 
-- **Unlimited notes per day.** Write as many as a day needs.
-- **Mood tracking.** Tag every note with a mood (`:D` `:)` `:|` `:(` `;(`).
-- **ASCII art gallery.** Browse built-in art, search by name, and create, edit, delete or inject your own.
-- **XP and levels.** Earn XP for writing and level up through 11 ranks from BEGINNER to TRANSCENDENT.
-- **Achievements.** Unlockable badges for streaks, media, long notes, and more.
-- **Streaks.** Daily writing streaks with XP bonuses.
+- Unlimited notes per day.
+- Rich text editor with bold, italic, underline, strikethrough, highlight, headings, fonts, colors, alignment, and RTL support.
+- Mood tags for every note, plus a 60-day mood bar.
+- ASCII art gallery with search, create, edit, delete, and one-click injection into a note.
+
+**Motivation**
+
+- XP and levels across 11 ranks, from BEGINNER to TRANSCENDENT.
+- Achievements for streaks, media attachments, long notes, burned notes, and more.
+- Daily streaks with XP bonuses at 3, 7, 14, 30, 60, and 100 days.
 
 **Memory**
 
-- **Sealed letters.** Write a letter to your future self and lock it until a chosen date.
-- **Unsent letters.** Write the letters you will never send.
-- **This day last year.** NOBARO reminds you what you were feeling one year ago.
-- **Gap detection.** It notices the days you missed and invites you to fill them in.
+- Sealed letters that stay locked until a date you choose.
+- Unsent letters for the things you will never send.
+- "This day last year" reminders.
+- Gap detection that points out missed days and invites you to fill them.
 
 **Tools**
 
-- **Search.** Full-text search across every note.
-- **Stats and analytics.** Overview, mood graphs, calendars, word frequency, monthly views, annual review export.
-- **Templates.** Save and reuse note templates.
-- **Screensaver.** A QBasic-style animated screensaver.
-- **Encryption.** XOR-based encrypted export (`.lne`) with password protection.
-- **Media attachments.** Attach images, audio, video, or any file to a note.
-- **Backups.** Automatic timestamped backups of all your data.
-- **Themes.** QBasic Classic, Green Phosphor, Amber Phosphor, Midnight, Paper.
-- **Cozy reading mode.** A distraction-free full-screen reader.
-- **Multiple languages.** English, Farsi, German, Korean, Chinese, Japanese, Arabic, with RTL support.
-- **Autosave.** Configurable interval-based saving.
-- **Desktop settings.** Run at startup, run at startup in tray, close to tray.
-- **System tray.** Tray icon with Show/Quit menu. Left-click shows the window.
+- Full-text search across every note.
+- Stats and analytics: overview, mood graphs, calendars, word frequency, monthly views, and annual review export.
+- Reusable note templates.
+- QBasic-style animated screensaver.
+- XOR-based encrypted export (`.lne`) with a password.
+- Media attachments for images, audio, video, and any other file.
+- Automatic timestamped backups.
+- Five themes: QBasic Classic, Green Phosphor, Amber Phosphor, Midnight, Paper.
+- Distraction-free full-screen reading mode.
+- English and Farsi UI with RTL support.
+- Configurable autosave.
+- Desktop settings: run at startup, run at startup in tray, and close to tray.
+- System tray with Show and Quit, plus left-click to restore the window.
+- A pixel pet that lives alongside your notes.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-editor.webp" alt="Main editor" width="400" loading="lazy" />
+      <br /><strong>Main editor</strong><br />
+      Rich text, moods, and a quiet writing surface.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-ascii-gallery.webp" alt="ASCII art gallery" width="400" loading="lazy" />
+      <br /><strong>ASCII art gallery</strong><br />
+      Browse, search, create, and inject ASCII art.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-stats.webp" alt="Stats and analytics" width="400" loading="lazy" />
+      <br /><strong>Stats and analytics</strong><br />
+      Overview, mood graphs, calendars, and word frequency.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-achievements.webp" alt="Achievements" width="400" loading="lazy" />
+      <br /><strong>Achievements</strong><br />
+      Badges for streaks, media, and long notes.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-year-in-pixels.webp" alt="Year in pixels" width="400" loading="lazy" />
+      <br /><strong>Year in pixels</strong><br />
+      A full year of moods on one grid.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-calendar-view.webp" alt="Calendar view" width="400" loading="lazy" />
+      <br /><strong>Calendar view</strong><br />
+      See which days you wrote and which you missed.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-themes.webp" alt="Themes" width="400" loading="lazy" />
+      <br /><strong>Themes</strong><br />
+      QBasic Classic, Green Phosphor, Amber Phosphor, Midnight, Paper.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-templates.webp" alt="Templates" width="400" loading="lazy" />
+      <br /><strong>Templates</strong><br />
+      Save reusable note structures.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-pets.webp" alt="Pixel pet" width="400" loading="lazy" />
+      <br /><strong>Pixel pet</strong><br />
+      A small companion that lives with your notes.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-word-frequency.webp" alt="Word frequency" width="400" loading="lazy" />
+      <br /><strong>Word frequency</strong><br />
+      The words you reach for most often.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-settings.webp" alt="Settings" width="400" loading="lazy" />
+      <br /><strong>Settings</strong><br />
+      Themes, language, autosave, and desktop behavior.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-about.webp" alt="About dialog" width="400" loading="lazy" />
+      <br /><strong>About</strong><br />
+      Version, credits, and project links.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-languages.webp" alt="Languages" width="400" loading="lazy" />
+      <br /><strong>Languages</strong><br />
+      English and Farsi, with RTL support.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-menu-1.webp" alt="Menu" width="400" loading="lazy" />
+      <br /><strong>Menu</strong><br />
+      File menu bar.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/desktop-menu-2.webp" alt="Menu" width="400" loading="lazy" />
+      <br /><strong>Menu</strong><br />
+      View menu bar.
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/desktop-menu-3.webp" alt="Menu" width="400" loading="lazy" />
+      <br /><strong>Menu</strong><br />
+      Tools menu bar.
+    </td>
+  </tr>
+</table>
 
 ## Quick Start
 
-### Option 1: Windows installer (recommended)
+### Windows installer (recommended)
 
-Download the latest `Nobaro_X.Y.Z_x64-setup.exe` (NSIS) or `.msi` from the **[Releases](https://github.com/mh3nj/nobaro/releases)** page and run it. No Rust or Node required.
+Download `Nobaro_2.0.0_x64-setup.exe` or `.msi` from the [Releases](https://github.com/mh3nj/nobaro/releases) page and run it. No Rust or Node needed.
 
-### Option 2: From source
+### From source
 
 ```bash
-# Requires Rust (rustc + cargo) and Node.js 18+
+# Requires Rust and Node.js 18+
 git clone https://github.com/mh3nj/nobaro.git
 cd nobaro
 npm install
 npm run tauri dev
 ```
 
-Your notes live in the app data folder as plain JSON. They are easy to read, back up, and keep forever.
+Notes are stored as plain JSON in the app data folder.
 
 ## Privacy and Data
 
-NOBARO is **offline-first by design**:
-
-- No internet connection, ever. The only exception is opening a media attachment with your system default app.
-- No accounts, no telemetry, no tracking.
-- All data is plain JSON on your disk.
-- Automatic timestamped backups.
-- Optional password and XOR encryption for exported archives (`.lne`).
-
-**You own your words. Always.**
+NOBARO is offline first. It makes no network connections, has no accounts, and collects no telemetry. Data is stored as plain JSON on your disk, with automatic timestamped backups. Exported archives can be protected with a password and XOR encryption (`.lne`). That encryption is not strong; it keeps casual eyes out.
 
 ## Architecture
 
@@ -126,56 +223,15 @@ See [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ```bash
 npm install
-npm run build          # build the frontend
-npx tauri build        # build MSI + NSIS installer + .exe
+npm run build
+npx tauri build
 ```
 
-Outputs land in `src-tauri/target/release/bundle/`.
+Outputs are written to `src-tauri/target/release/bundle/`.
 
 ## Mobile Companion
 
-Take your soul with you. The Flutter version of NOBARO lives at:
-
-**[github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile)**
-
-It shares the same data model and JSON storage format, so notes stay portable.
-
-## Screenshots
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/screenshots/desktop-editor.webp" alt="Desktop main editor" width="400" />
-      <br />
-      <strong>Main editor</strong>
-      <br />
-      Write unlimited notes per day with rich text and mood tags.
-    </td>
-    <td align="center">
-      <img src="docs/screenshots/desktop-ascii-gallery.webp" alt="ASCII art gallery" width="400" />
-      <br />
-      <strong>ASCII art gallery</strong>
-      <br />
-      Browse, search, create, and inject ASCII art into any note.
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="docs/screenshots/desktop-stats.webp" alt="Stats and mood graph" width="400" />
-      <br />
-      <strong>Stats and mood graph</strong>
-      <br />
-      See your mood patterns, streaks, and word frequency over time.
-    </td>
-    <td align="center">
-      <img src="docs/screenshots/desktop-themes.webp" alt="Theme comparison" width="400" />
-      <br />
-      <strong>Themes</strong>
-      <br />
-      Five themes from QBasic Classic to Midnight.
-    </td>
-  </tr>
-</table>
+The Flutter version is at [github.com/mh3nj/nobaro-mobile](https://github.com/mh3nj/nobaro-mobile). It shares the data model and JSON storage format.
 
 ## Roadmap
 
@@ -183,17 +239,17 @@ See [ROADMAP.md](ROADMAP.md).
 
 ## Contributing
 
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
-- **Developed by:** [github.com/mh3nj](https://github.com/mh3nj), [mh3n.com](https://mh3n.com)
-- **Logo designed by:** [parsegan.com](https://parsegan.com)
-- **Sponsored by:** [dahgan.com](https://dahgan.com)
+- Developed by [mh3nj](https://github.com/mh3nj) and [mh3n.com](https://mh3n.com).
+- Logo by [parsegan.com](https://parsegan.com).
+- Sponsored by [dahgan.com](https://dahgan.com).
 
 ## License
 
-MIT. See [LICENSE](LICENSE). You can use, modify, and distribute this software freely. Attribution is appreciated but not required.
+MIT. See [LICENSE](LICENSE).
 
 ```
 10 PRINT "you matter"
